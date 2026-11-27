@@ -2,7 +2,7 @@
 
 Python backend developer from Montevideo, Uruguay, focused on **automation, integrations and AI**.
 
-- 🛠️ IT Support at a brokerage firm, where I build internal tools and AI agents that automate repetitive support work (~2 h saved per day).
+- 🛠️ IT Support at a brokerage firm. On my own initiative I built tools and AI agents that automate my support work (they save me ~2 h a day).
 - 🎓 Computer Engineering student at Universidad de la República (Facultad de Ingeniería).
 - 🌱 Currently learning: **Docker, Linux, AWS and Terraform**, applied to my own projects.
 - 🗣️ Spanish (native) · English (B2)
