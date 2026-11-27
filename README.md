@@ -7,7 +7,17 @@ Python backend developer from Montevideo, Uruguay, focused on **automation, inte
 - 🌱 Currently learning: **Docker, Linux, AWS and Terraform**, applied to my own projects.
 - 🗣️ Spanish (native) · English (B2)
 
-## Featured project
+## Featured projects
+
+**[it-support-dashboard](https://github.com/leosuarrzz/it-support-dashboard)**: the IT support dashboard I use every day at work, built on Google Apps Script. **[Live demo with fake data](https://leosuarrzz.github.io/it-support-dashboard/demo/)**
+
+`Google Apps Script` `JavaScript` `HTML/CSS` `Gmail API` `Slack API` `Jira API` `Google Sheets`
+
+- Tickets, Gmail, Slack, Jira, inventory, loans, renewals, onboarding and statistics in one screen
+- A mail or Slack message becomes a ticket in one click, auto-classified and attributed to the right department
+- No server or database to maintain; access restricted to an allowlist and secrets kept server-side
+
+<a href="https://github.com/leosuarrzz/it-support-dashboard"><img src="https://raw.githubusercontent.com/leosuarrzz/it-support-dashboard/main/docs/01-inicio.png" alt="IT support dashboard" width="720"></a>
 
 **[bot-whatsapp](https://github.com/leosuarrzz/bot-whatsapp)**: multi-tenant WhatsApp assistant for small businesses.
 
@@ -19,7 +29,7 @@ Python backend developer from Montevideo, Uruguay, focused on **automation, inte
 
 ## Stack
 
-- **Languages:** Python, SQL, JavaScript (Google Apps Script)
+- **Languages:** Python, SQL, JavaScript (Google Apps Script), HTML/CSS
 - **Backend:** FastAPI, REST APIs, webhooks, PostgreSQL
 - **AI:** Claude and Gemini APIs, function-calling agents
 - **Integrations:** WhatsApp Cloud API, Gmail, Slack and Jira APIs, n8n
